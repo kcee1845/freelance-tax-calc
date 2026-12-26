@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About &amp; Tax Methodology | FreelanceTaxCalc.us</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Crect width='40' height='40' rx='12' fill='%230e2a38'/%3E%3Crect x='10' y='9.5' width='20' height='5' rx='2.5' fill='%238edab6'/%3E%3Cpath d='M10 19.5C10 18.12 11.12 17 12.5 17H21.5C22.88 17 24 18.12 24 19.5C24 20.88 22.88 22 21.5 22H15V28C15 29.38 13.88 30.5 12.5 30.5C11.12 30.5 10 29.38 10 28V19.5Z' fill='%23ffffff'/%3E%3Cpath d='M20.5 26.8L23.5 29.8L30.2 22.5' stroke='%238edab6' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <meta
     name="description"
     content="Learn how FreelanceTaxCalc.us calculates 2026 US self-employment tax, federal income brackets, state effective rates, and Section 199A QBI deductions."
@@ -17,6 +18,12 @@
     property="og:description"
     content="Our mission, 2026 IRS calculation methodology, state tax rate baseline approach, and commitment to accuracy and privacy."
   />
+  <meta property="og:url" content="https://freelancetaxcalc.us/about.html" />
+  <meta property="og:image" content="https://freelancetaxcalc.us/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About &amp; Tax Methodology | FreelanceTaxCalc.us" />
+  <meta name="twitter:description" content="Our mission, 2026 IRS calculation methodology, state tax rate baseline approach, and commitment to accuracy and privacy." />
+  <meta name="twitter:image" content="https://freelancetaxcalc.us/og-image.jpg" />
   <style>
     :root {
       --primary: #0e2a38;
@@ -86,13 +93,11 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      font-size: 1.08rem;
-      font-weight: 800;
-      letter-spacing: -0.025em;
+      gap: 11px;
       color: var(--primary);
       white-space: nowrap;
       flex-shrink: 0;
+      text-decoration: none;
     }
 
     .brand:hover { text-decoration: none; }
@@ -101,14 +106,21 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #c6efe0 0%, #52b78f 100%);
-      color: var(--primary);
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
       flex-shrink: 0;
-      box-shadow: 0 2px 8px rgba(47, 141, 109, 0.22);
+      box-shadow: 0 3px 10px rgba(14, 42, 56, 0.18), 0 1px 2px rgba(47, 141, 109, 0.16);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
+
+    .brand:hover .brand-mark { transform: translateY(-1px); box-shadow: 0 5px 14px rgba(14, 42, 56, 0.24), 0 2px 6px rgba(47, 141, 109, 0.24); }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-name { font-size: 1.06rem; font-weight: 800; letter-spacing: -0.03em; color: var(--primary); }
+    .brand-accent { color: var(--accent); }
+    .brand-tld { font-size: 0.92rem; font-weight: 700; color: var(--subtle); }
+    .brand-sub { margin-top: 2px; font-size: 0.58rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--subtle); }
+    @media (max-width: 420px) { .brand-sub { display: none; } .brand-name { font-size: 0.98rem; } }
 
     .site-nav { display: flex; align-items: center; gap: 28px; }
 
@@ -179,31 +191,42 @@
 
     .page-hero {
       background:
-        radial-gradient(55% 80% at 85% 20%, rgba(111, 207, 165, 0.32) 0%, rgba(111, 207, 165, 0) 70%),
+        radial-gradient(60% 95% at 50% 0%, rgba(111, 207, 165, 0.28) 0%, rgba(111, 207, 165, 0) 70%),
         linear-gradient(180deg, #edf7f3 0%, #f6faf8 100%);
-      padding: 44px 0 32px;
+      padding: 48px 0 36px;
       text-align: center;
       border-bottom: 1px solid var(--border);
     }
 
+    .page-hero .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
     .page-kicker {
-      margin: 0 0 10px;
+      margin: 0 auto 10px;
+      max-width: none;
       font-size: 0.78rem;
       font-weight: 700;
       letter-spacing: 0.14em;
+      text-indent: 0.14em;
       text-transform: uppercase;
       color: var(--accent);
+      text-align: center;
     }
 
     h1 {
       margin: 0 auto 12px;
-      max-width: 720px;
+      max-width: 760px;
       font-size: clamp(1.85rem, 3.4vw, 2.55rem);
       line-height: 1.15;
       font-weight: 800;
       letter-spacing: -0.025em;
       color: var(--primary);
       text-wrap: balance;
+      text-align: center;
     }
 
     .hero-lead {
@@ -211,9 +234,45 @@
       max-width: 640px;
       font-size: 1.02rem;
       color: var(--muted);
+      text-wrap: balance;
+      text-align: center;
     }
 
-    .page-wrap { padding: 36px 0 12px; }
+    .page-wrap { padding: 28px 0 12px; }
+
+    /* AdSense CLS-Safe Reserved Containers */
+    .ad-slot {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 840px;
+      min-height: 90px;
+      margin: 0 auto 24px;
+      padding: 12px;
+      background-color: #f0f6f3;
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      color: var(--subtle);
+      text-align: center;
+    }
+
+    .ad-slot-bottom { margin: 28px auto 0; }
+
+    .ad-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--subtle);
+      font-weight: 700;
+    }
+
+    .ad-hint {
+      font-size: 0.78rem;
+      color: var(--subtle);
+      margin-top: 4px;
+    }
 
     .page-card {
       max-width: 840px;
@@ -235,8 +294,9 @@
 
     h2:first-child { margin-top: 0; }
 
-    p { margin: 0 0 14px; color: #344a54; max-width: 72ch; }
-    ul { margin: 0 0 16px; padding-left: 22px; color: #344a54; max-width: 72ch; }
+    p { margin: 0 0 14px; color: #344a54; }
+    ul { margin: 0 0 16px; padding-left: 22px; color: #344a54; }
+    .page-card p, .page-card ul { max-width: 72ch; }
     li { margin-bottom: 8px; line-height: 1.62; }
 
     .table-wrap {
@@ -310,7 +370,9 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .footer-brand { font-size: 1rem; font-weight: 800; color: var(--primary); }
+    .footer-brand { display: inline-flex; align-items: center; gap: 9px; font-size: 1rem; font-weight: 800; letter-spacing: -0.025em; color: var(--primary); text-decoration: none; }
+    .footer-brand:hover { text-decoration: none; }
+    .footer-brand-mark { display: inline-flex; width: 26px; height: 26px; flex-shrink: 0; border-radius: 8px; box-shadow: 0 2px 6px rgba(14, 42, 56, 0.16); }
     .footer-links { display: flex; flex-wrap: wrap; gap: 22px; }
     .footer-links a { font-size: 0.875rem; font-weight: 500; color: var(--muted); }
     .footer-links a:hover { color: var(--accent-dark); }
@@ -325,19 +387,165 @@
       .page-card { padding: 26px 20px; }
       .cta-banner { padding: 26px 22px; }
     }
+
+    .header-actions { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+
+    .theme-toggle {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 54px;
+      height: 30px;
+      padding: 0 7px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-strong);
+      background-color: #e9f2ee;
+      color: var(--muted);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .theme-toggle:hover { border-color: var(--accent); }
+
+    .theme-icon {
+      position: relative;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 14px;
+      height: 14px;
+      line-height: 0;
+      transition: color 0.2s ease;
+    }
+
+    .theme-icon-sun { color: #b45309; }
+    .theme-icon-moon { color: #546d78; }
+
+    .theme-thumb {
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      z-index: 1;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: #ffffff;
+      box-shadow: 0 1px 4px rgba(14, 42, 56, 0.22);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+    }
+
+    [data-theme="dark"] .theme-toggle { background-color: #16303c; border-color: #3d7863; }
+    [data-theme="dark"] .theme-thumb { transform: translateX(24px); background-color: var(--mint); }
+    [data-theme="dark"] .theme-icon-sun { color: #7e9ca4; }
+    [data-theme="dark"] .theme-icon-moon { color: #0b2430; }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #08151d;
+      --card: #0e212b;
+      --text: #eaf3f0;
+      --muted: #a9c0c6;
+      --subtle: #829ea6;
+      --border: #1e3744;
+      --border-strong: #2c4c5d;
+      --mint-soft: #133128;
+      --mint-pale: #122a36;
+      --mint-border: #285e4d;
+      --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.32), 0 14px 34px rgba(0, 0, 0, 0.38);
+    }
+
+    [data-theme="dark"] a { color: var(--mint); }
+    [data-theme="dark"] .site-header { background-color: rgba(8, 21, 29, 0.9); border-bottom-color: var(--border); }
+    [data-theme="dark"] .brand,
+    [data-theme="dark"] .brand-name,
+    [data-theme="dark"] .footer-brand,
+    [data-theme="dark"] h1,
+    [data-theme="dark"] h2,
+    [data-theme="dark"] .mobile-nav a { color: #eaf5f1; }
+    [data-theme="dark"] .brand-accent { color: var(--mint); }
+    [data-theme="dark"] .brand-tld,
+    [data-theme="dark"] .brand-sub { color: var(--subtle); }
+    [data-theme="dark"] .brand-mark,
+    [data-theme="dark"] .footer-brand-mark { box-shadow: 0 0 0 1px rgba(142, 218, 182, 0.28), 0 4px 12px rgba(0, 0, 0, 0.35); }
+    [data-theme="dark"] .site-nav a:hover { color: var(--mint); }
+    [data-theme="dark"] .header-cta { background-color: var(--mint); color: #0b2430; }
+    [data-theme="dark"] .header-cta:hover { background-color: var(--mint-hover); }
+    [data-theme="dark"] .nav-toggle,
+    [data-theme="dark"] .mobile-nav { background-color: var(--card); border-color: var(--border-strong); color: var(--text); }
+    [data-theme="dark"] .page-hero {
+      background:
+        radial-gradient(60% 95% at 50% 0%, rgba(47, 141, 109, 0.25) 0%, rgba(47, 141, 109, 0) 70%),
+        linear-gradient(180deg, #0b1e28 0%, #08151d 100%);
+    }
+    [data-theme="dark"] .ad-slot { background-color: #0c1f29; border-color: var(--border-strong); }
+    [data-theme="dark"] .page-card p,
+    [data-theme="dark"] .page-card ul { color: #bfd1d6; }
+    [data-theme="dark"] .param-table thead th { color: #eaf5f1; }
+    [data-theme="dark"] .param-table td { color: #d6e4e8; }
+    [data-theme="dark"] .site-footer { background-color: #0b1c25; border-top-color: var(--border); }
+    [data-theme="dark"] .footer-links a:hover { color: var(--mint); }
+
+    /* Floating Auto-Scroll & Back-to-Top Controls */
+    .auto-scroll-dock { position: fixed; right: 20px; bottom: 20px; z-index: 45; display: inline-flex; align-items: center; gap: 8px; }
+    .auto-scroll-btn, .scroll-top-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-family: inherit; font-size: 0.82rem; font-weight: 700; border-radius: 999px; cursor: pointer; transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease; box-shadow: 0 6px 20px rgba(14, 42, 56, 0.18), 0 2px 6px rgba(14, 42, 56, 0.1); }
+    .auto-scroll-btn { height: 40px; padding: 0 15px; background-color: var(--primary); color: #ffffff; border: 1.5px solid var(--primary); white-space: nowrap; }
+    .auto-scroll-btn:hover { background-color: var(--primary-hover); transform: translateY(-1px); }
+    .auto-scroll-btn.is-scrolling { background-color: var(--accent); border-color: var(--accent); color: #ffffff; }
+    .auto-scroll-btn .as-icon-pause { display: none; }
+    .auto-scroll-btn.is-scrolling .as-icon-play { display: none; }
+    .auto-scroll-btn.is-scrolling .as-icon-pause { display: inline-flex; }
+    .scroll-top-btn { width: 40px; height: 40px; padding: 0; background-color: var(--card); color: var(--primary); border: 1.5px solid var(--border-strong); }
+    .scroll-top-btn:hover { border-color: var(--accent); color: var(--accent-dark); transform: translateY(-1px); }
+    .scroll-top-btn[hidden] { display: none !important; }
+    [data-theme="dark"] .auto-scroll-btn { background-color: #133128; border-color: var(--mint); color: var(--mint); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); }
+    [data-theme="dark"] .auto-scroll-btn:hover { background-color: #1a4538; }
+    [data-theme="dark"] .auto-scroll-btn.is-scrolling { background-color: var(--mint); border-color: var(--mint); color: #0b2430; }
+    [data-theme="dark"] .scroll-top-btn { background-color: var(--card); border-color: var(--border-strong); color: var(--mint); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); }
+    [data-theme="dark"] .scroll-top-btn:hover { border-color: var(--mint); }
+    @media (max-width: 520px) { .auto-scroll-dock { right: 14px; bottom: 14px; gap: 6px; } .auto-scroll-btn { width: 42px; height: 42px; padding: 0; } .auto-scroll-label { display: none; } .scroll-top-btn { width: 42px; height: 42px; } }
+    @media print { .auto-scroll-dock { display: none !important; } }
   </style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ftc-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M5 17L12 4l7 6-7 10-7-3z"></path>
-            <path d="M5 17l14-7"></path>
+          <svg width="38" height="38" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="ftcLogoBg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#143b4e"/>
+                <stop offset="100%" stop-color="#091f2a"/>
+              </linearGradient>
+              <linearGradient id="ftcLogoMint" x1="10" y1="9" x2="30" y2="15" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#a8ebd0"/>
+                <stop offset="100%" stop-color="#38a67f"/>
+              </linearGradient>
+            </defs>
+            <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="11.25" fill="url(#ftcLogoBg)" stroke="#48a885" stroke-opacity="0.38" stroke-width="1.5"/>
+            <rect x="10" y="9.5" width="20" height="5" rx="2.5" fill="url(#ftcLogoMint)"/>
+            <path d="M10 19.5C10 18.1193 11.1193 17 12.5 17H21.5C22.8807 17 24 18.1193 24 19.5C24 20.8807 22.8807 22 21.5 22H15V28C15 29.3807 13.8807 30.5 12.5 30.5C11.1193 30.5 10 29.3807 10 28V19.5Z" fill="#ffffff"/>
+            <path d="M20.5 26.8L23.5 29.8L30.2 22.5" stroke="#8edab6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </span>
-        <span>FreelanceTaxCalc.us</span>
+        <span class="brand-text">
+          <span class="brand-name">Freelance<span class="brand-accent">TaxCalc</span><span class="brand-tld">.us</span></span>
+          <span class="brand-sub">2026 1099 Tax Estimator</span>
+        </span>
       </a>
 
       <nav class="site-nav" aria-label="Primary navigation">
@@ -347,18 +555,30 @@
         <a href="index.html#faq">FAQ</a>
       </nav>
 
-      <a class="header-cta" href="index.html#calculator">
-        <span>Open Calculator</span>
-        <span aria-hidden="true">&rarr;</span>
-      </a>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" role="switch" aria-checked="false" aria-label="Toggle dark mode" title="Switch to dark mode">
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+          </span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </span>
+          <span class="theme-thumb" aria-hidden="true"></span>
+        </button>
 
-      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </button>
+        <a class="header-cta" href="index.html#calculator">
+          <span>Open Calculator</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
     </div>
 
     <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
@@ -381,6 +601,12 @@
 
   <main class="page-wrap">
     <div class="container">
+      <!-- AdSense CLS-Safe Container (Top Banner) -->
+      <aside class="ad-slot" aria-label="Advertisement">
+        <span class="ad-label">Advertisement</span>
+        <span class="ad-hint">Reserved 90px responsive banner slot</span>
+      </aside>
+
       <article class="page-card">
         <h2>Why We Built This Tool</h2>
         <p>
@@ -466,6 +692,12 @@
         </ul>
       </article>
 
+      <!-- AdSense CLS-Safe Container (Bottom Banner) -->
+      <aside class="ad-slot ad-slot-bottom" aria-label="Advertisement">
+        <span class="ad-label">Advertisement</span>
+        <span class="ad-hint">Reserved 90px responsive banner slot</span>
+      </aside>
+
       <section class="cta-banner" aria-label="Open tax calculator">
         <div>
           <h3>Ready to Estimate <em>2026 Taxes?</em></h3>
@@ -482,7 +714,17 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
-        <span class="footer-brand">FreelanceTaxCalc.us</span>
+        <a class="footer-brand" href="index.html">
+          <span class="footer-brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="11.25" fill="#0e2a38" stroke="#48a885" stroke-opacity="0.35" stroke-width="1.5"/>
+              <rect x="10" y="9.5" width="20" height="5" rx="2.5" fill="#8edab6"/>
+              <path d="M10 19.5C10 18.1193 11.1193 17 12.5 17H21.5C22.8807 17 24 18.1193 24 19.5C24 20.8807 22.8807 22 21.5 22H15V28C15 29.3807 13.8807 30.5 12.5 30.5C11.1193 30.5 10 29.3807 10 28V19.5Z" fill="#ffffff"/>
+              <path d="M20.5 26.8L23.5 29.8L30.2 22.5" stroke="#8edab6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">Freelance<span class="brand-accent">TaxCalc</span><span class="brand-tld">.us</span></span>
+        </a>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
@@ -508,6 +750,67 @@
           btn.setAttribute("aria-expanded", String(open));
         });
       }
+
+      const themeToggle = document.getElementById("themeToggle");
+      function syncThemeBtn() {
+        if (!themeToggle) return;
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        themeToggle.setAttribute("aria-checked", String(isDark));
+        themeToggle.setAttribute("title", isDark ? "Switch to light mode" : "Switch to dark mode");
+      }
+      if (themeToggle) {
+        syncThemeBtn();
+        themeToggle.addEventListener("click", function () {
+          const nextDark = document.documentElement.getAttribute("data-theme") !== "dark";
+          if (nextDark) {
+            document.documentElement.setAttribute("data-theme", "dark");
+          } else {
+            document.documentElement.removeAttribute("data-theme");
+          }
+          try { localStorage.setItem("ftc-theme", nextDark ? "dark" : "light"); } catch (e) {}
+          syncThemeBtn();
+        });
+        window.addEventListener("storage", function (ev) {
+          if (ev.key === "ftc-theme") {
+            if (ev.newValue === "dark") {
+              document.documentElement.setAttribute("data-theme", "dark");
+            } else {
+              document.documentElement.removeAttribute("data-theme");
+            }
+            syncThemeBtn();
+          }
+        });
+      }
+    })();
+  </script>
+  <div class="auto-scroll-dock" aria-label="Page scrolling controls">
+    <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top" title="Scroll to top" hidden>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <button type="button" class="auto-scroll-btn" id="autoScrollBtn" aria-pressed="false" aria-label="Start auto scroll" title="Toggle hands-free auto scroll">
+      <svg class="as-icon-play" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      <svg class="as-icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"></rect><rect x="14" y="5" width="4" height="14" rx="1"></rect></svg>
+      <span class="auto-scroll-label" id="autoScrollLabel">Auto Scroll</span>
+    </button>
+  </div>
+  <script>
+    (function () {
+      var autoBtn = document.getElementById("autoScrollBtn"), autoLabel = document.getElementById("autoScrollLabel"), topBtn = document.getElementById("scrollTopBtn");
+      if (!autoBtn) return;
+      var scrolling = false, rafId = null, lastTs = 0, posY = 0, SPEED = 65;
+      function maxY() { return Math.max(0, document.documentElement.scrollHeight - window.innerHeight); }
+      function jump(y) { try { window.scrollTo({ top: y, behavior: "instant" }); } catch (e) { window.scrollTo(0, y); } }
+      function syncTop() { if (topBtn) topBtn.hidden = (window.scrollY || window.pageYOffset || 0) < 360; }
+      function stop() { scrolling = false; if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; } autoBtn.classList.remove("is-scrolling"); autoBtn.setAttribute("aria-pressed", "false"); autoBtn.setAttribute("aria-label", "Start auto scroll"); if (autoLabel) autoLabel.textContent = "Auto Scroll"; }
+      function step(ts) { if (!scrolling) return; if (!lastTs) lastTs = ts; var dt = Math.min(0.05, Math.max(0, (ts - lastTs) / 1000)); lastTs = ts; var limit = maxY(); posY += SPEED * dt; if (posY >= limit) { jump(limit); stop(); syncTop(); return; } jump(posY); rafId = requestAnimationFrame(step); }
+      function start() { var limit = maxY(); if (limit <= 4) return; posY = window.scrollY || window.pageYOffset || 0; if (posY >= limit - 4) { posY = 0; jump(0); } scrolling = true; lastTs = 0; autoBtn.classList.add("is-scrolling"); autoBtn.setAttribute("aria-pressed", "true"); autoBtn.setAttribute("aria-label", "Pause auto scroll"); if (autoLabel) autoLabel.textContent = "Pause"; rafId = requestAnimationFrame(step); }
+      autoBtn.addEventListener("click", function () { if (scrolling) stop(); else start(); });
+      if (topBtn) topBtn.addEventListener("click", function () { stop(); var r = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches; try { window.scrollTo({ top: 0, behavior: r ? "auto" : "smooth" }); } catch (e) { window.scrollTo(0, 0); } });
+      window.addEventListener("scroll", syncTop, { passive: true });
+      window.addEventListener("wheel", function () { if (scrolling) stop(); }, { passive: true });
+      window.addEventListener("touchstart", function () { if (scrolling) stop(); }, { passive: true });
+      window.addEventListener("keydown", function (ev) { if (scrolling && (ev.key === "Escape" || ev.key === "ArrowUp" || ev.key === "ArrowDown" || ev.key === "PageUp" || ev.key === "PageDown" || ev.key === "Home" || ev.key === "End")) stop(); });
+      syncTop();
     })();
   </script>
 </body>

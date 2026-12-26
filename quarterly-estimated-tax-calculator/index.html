@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 Quarterly Estimated Tax Calculator | FreelanceTaxCalc.us</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Crect width='40' height='40' rx='12' fill='%230e2a38'/%3E%3Crect x='10' y='9.5' width='20' height='5' rx='2.5' fill='%238edab6'/%3E%3Cpath d='M10 19.5C10 18.12 11.12 17 12.5 17H21.5C22.88 17 24 18.12 24 19.5C24 20.88 22.88 22 21.5 22H15V28C15 29.38 13.88 30.5 12.5 30.5C11.12 30.5 10 29.38 10 28V19.5Z' fill='%23ffffff'/%3E%3Cpath d='M20.5 26.8L23.5 29.8L30.2 22.5' stroke='%238edab6' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <meta name="description" content="Calculate your 2026 Form 1040-ES quarterly estimated tax payments, IRS safe-harbor minimums (90% / 100% / 110%), and exact Q1–Q4 due dates for free." />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <link rel="canonical" href="https://freelancetaxcalc.us/quarterly-estimated-tax-calculator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FreelanceTaxCalc.us" />
+  <meta property="og:title" content="2026 Quarterly Estimated Tax Calculator | FreelanceTaxCalc.us" />
+  <meta property="og:description" content="Calculate your 2026 Form 1040-ES quarterly estimated tax payments, IRS safe-harbor minimums (90% / 100% / 110%), and exact Q1–Q4 due dates for free." />
+  <meta property="og:url" content="https://freelancetaxcalc.us/quarterly-estimated-tax-calculator/" />
+  <meta property="og:image" content="https://freelancetaxcalc.us/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="2026 Quarterly Estimated Tax Calculator | FreelanceTaxCalc.us" />
+  <meta name="twitter:description" content="Estimate 2026 Q1–Q4 IRS Form 1040-ES payments and safe-harbor minimums instantly." />
+  <meta name="twitter:image" content="https://freelancetaxcalc.us/og-image.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "2026 Quarterly Estimated Tax Calculator",
+    "url": "https://freelancetaxcalc.us/quarterly-estimated-tax-calculator/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "All",
+    "description": "Free browser-based calculator for 2026 IRS Form 1040-ES quarterly estimated tax installments and safe-harbor penalty avoidance.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <style>
+    :root { --primary:#0e2a38; --primary-hover:#091d27; --accent:#2f8d6d; --accent-dark:#226f55; --mint:#8edab6; --mint-soft:#e7f6ef; --mint-pale:#f2faf6; --mint-border:#bfe3d3; --bg:#f6faf8; --card:#ffffff; --text:#0e222e; --muted:#455b66; --subtle:#627782; --border:#dce7e2; --border-strong:#c2d4cd; --radius-xl:20px; --radius-md:12px; --radius-sm:8px; --radius-pill:999px; --shadow-card:0 2px 6px rgba(14,42,56,.03),0 12px 32px rgba(14,42,56,.06); --font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; --font-mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; --max-w:1140px; }
+    *,*::before,*::after { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:var(--font-sans); font-size:16px; line-height:1.65; color:var(--text); background-color:var(--bg); -webkit-font-smoothing:antialiased; }
+    a { color:var(--accent-dark); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+    .container { width:100%; max-width:var(--max-w); margin:0 auto; padding:0 24px; }
+    .tabular { font-variant-numeric:tabular-nums; }
+    .site-header { position:sticky; top:0; z-index:50; background:rgba(246,250,248,.92); border-bottom:1px solid rgba(220,231,226,.9); backdrop-filter:blur(10px); }
+    .header-inner { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:68px; padding:8px 0; }
+    .brand { display:inline-flex; align-items:center; gap:11px; color:var(--primary); white-space:nowrap; text-decoration:none; }
+    .brand:hover { text-decoration:none; }
+    .brand-mark { display:inline-flex; width:38px; height:38px; border-radius:11px; box-shadow:0 3px 10px rgba(14,42,56,.18); }
+    .brand-text { display:flex; flex-direction:column; line-height:1.05; }
+    .brand-name { font-size:1.06rem; font-weight:800; letter-spacing:-.03em; color:var(--primary); }
+    .brand-accent { color:var(--accent); }
+    .brand-tld { font-size:.92rem; font-weight:700; color:var(--subtle); }
+    .brand-sub { margin-top:2px; font-size:.58rem; font-weight:700; letter-spacing:.15em; text-transform:uppercase; color:var(--subtle); }
+    .site-nav { display:flex; align-items:center; gap:28px; }
+    .site-nav a { font-size:.9rem; font-weight:500; color:var(--muted); white-space:nowrap; }
+    .site-nav a:hover { color:var(--primary); text-decoration:none; }
+    .header-actions { display:flex; align-items:center; gap:12px; }
+    .header-cta { display:inline-flex; align-items:center; gap:8px; padding:10px 20px; border-radius:var(--radius-pill); background:var(--primary); color:#fff; font-size:.875rem; font-weight:600; white-space:nowrap; }
+    .header-cta:hover { background:var(--primary-hover); text-decoration:none; }
+    .theme-toggle { position:relative; display:inline-flex; align-items:center; justify-content:space-between; width:54px; height:30px; padding:0 7px; border-radius:var(--radius-pill); border:1px solid var(--border-strong); background:#e9f2ee; cursor:pointer; }
+    .theme-icon { position:relative; z-index:2; display:inline-flex; }
+    .theme-icon-sun { color:#b45309; } .theme-icon-moon { color:#546d78; }
+    .theme-thumb { position:absolute; top:3px; left:3px; z-index:1; width:22px; height:22px; border-radius:50%; background:#fff; box-shadow:0 1px 4px rgba(14,42,56,.22); transition:transform .22s ease; }
+    .nav-toggle { display:none; align-items:center; justify-content:center; width:40px; height:40px; border:1px solid var(--border-strong); border-radius:var(--radius-sm); background:var(--card); color:var(--primary); cursor:pointer; }
+    .mobile-nav { display:none; border-top:1px solid var(--border); background:var(--card); padding:12px 24px 18px; }
+    .mobile-nav.is-open { display:block; }
+    .mobile-nav a { display:block; padding:11px 4px; color:var(--text); border-bottom:1px solid var(--border); }
+    .page-hero { background:radial-gradient(60% 100% at 50% 0%,rgba(142,218,182,.35) 0%,rgba(142,218,182,0) 70%),linear-gradient(180deg,#edf7f3 0%,var(--bg) 100%); padding:52px 0 36px; border-bottom:1px solid var(--border); text-align:center; }
+    .page-hero .container { display:flex; flex-direction:column; align-items:center; }
+    .page-kicker { margin:0 0 10px; font-size:.78rem; font-weight:700; letter-spacing:.14em; text-indent:.14em; text-transform:uppercase; color:var(--accent); }
+    .page-hero h1 { margin:0 0 14px; font-size:clamp(1.85rem,3.6vw,2.65rem); font-weight:800; line-height:1.15; letter-spacing:-.025em; color:var(--primary); text-wrap:balance; }
+    .hero-lead { margin:0; max-width:640px; font-size:1.02rem; color:var(--muted); text-wrap:balance; }
+    .page-wrap { padding:34px 0 24px; }
+    .tool-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); gap:24px; margin-bottom:28px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius-xl); box-shadow:var(--shadow-card); padding:28px; }
+    .card-featured { background:linear-gradient(180deg,#effaf5 0%,#e4f5ed 55%,#f7fcfa 100%); border:1.5px solid var(--mint-border); }
+    .card h2 { margin:0 0 14px; font-size:1.25rem; font-weight:800; color:var(--primary); }
+    .field { margin-bottom:16px; }
+    .field label { display:flex; justify-content:space-between; font-size:.875rem; font-weight:600; color:var(--primary); margin-bottom:6px; }
+    .field input,.field select { width:100%; min-height:44px; padding:10px 14px; font-family:inherit; font-size:.96rem; color:var(--text); background:#fff; border:1px solid var(--border-strong); border-radius:var(--radius-md); }
+    .field input:focus,.field select:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(47,141,109,.16); }
+    .check-row { display:flex; align-items:flex-start; gap:10px; padding:12px 14px; background:var(--mint-pale); border:1px solid var(--mint-border); border-radius:var(--radius-md); cursor:pointer; }
+    .check-row input { width:18px; height:18px; margin-top:2px; accent-color:var(--accent); }
+    .callout { background:linear-gradient(110deg,#0e2a38 0%,#163d4f 100%); color:#fff; border-radius:16px; padding:20px 22px; margin-bottom:18px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; }
+    .callout-label { font-size:.78rem; font-weight:600; color:var(--mint); }
+    .callout-value { font-size:2rem; font-weight:800; line-height:1.1; }
+    .callout-sub { font-size:.78rem; color:#c5ddd3; margin-top:4px; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:var(--radius-md); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; text-align:left; }
+    th,td { padding:12px 14px; border-bottom:1px solid var(--border); }
+    th { background:var(--mint-pale); color:var(--primary); font-weight:700; }
+    tr:last-child td { border-bottom:none; }
+    .num { font-family:var(--font-mono); text-align:right; white-space:nowrap; }
+    .ad-slot { display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:90px; max-width:970px; margin:24px auto; background:#f0f6f3; border:1px dashed var(--border-strong); border-radius:var(--radius-md); color:var(--subtle); text-align:center; padding:12px; }
+    .ad-label { font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; font-weight:700; }
+    .ad-hint { font-size:.78rem; margin-top:4px; }
+    .related-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:14px; padding:0; list-style:none; }
+    .related-links a { display:block; padding:12px 14px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--mint-pale); font-weight:600; font-size:.88rem; }
+    .site-footer { margin-top:44px; background:#fff; border-top:1px solid var(--border); padding:32px 0; }
+    .footer-top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; padding-bottom:18px; border-bottom:1px solid var(--border); }
+    .footer-brand { display:inline-flex; align-items:center; gap:9px; font-weight:800; color:var(--primary); }
+    .footer-links { display:flex; flex-wrap:wrap; gap:20px; }
+    .footer-links a { font-size:.875rem; color:var(--muted); }
+    .footer-bottom { padding-top:16px; font-size:.8rem; color:var(--subtle); }
+    [data-theme="dark"] { color-scheme:dark; --bg:#08151d; --card:#0e212b; --text:#eaf3f0; --muted:#a9c0c6; --subtle:#829ea6; --border:#1e3744; --border-strong:#2c4c5d; --mint-soft:#133128; --mint-pale:#102630; --mint-border:#285e4d; --shadow-card:0 4px 12px rgba(0,0,0,.32),0 14px 34px rgba(0,0,0,.38); }
+    [data-theme="dark"] a { color:var(--mint); }
+    [data-theme="dark"] .site-header { background:rgba(8,21,29,.9); border-bottom-color:var(--border); }
+    [data-theme="dark"] .brand-name,[data-theme="dark"] .footer-brand,[data-theme="dark"] .page-hero h1,[data-theme="dark"] .card h2,[data-theme="dark"] .field label,[data-theme="dark"] th,[data-theme="dark"] .mobile-nav a { color:#eaf5f1; }
+    [data-theme="dark"] .brand-accent { color:var(--mint); }
+    [data-theme="dark"] .header-cta { background:var(--mint); color:#0b2430; }
+    [data-theme="dark"] .theme-toggle { background:#16303c; border-color:#3d7863; }
+    [data-theme="dark"] .theme-thumb { transform:translateX(24px); background:var(--mint); }
+    [data-theme="dark"] .page-hero { background:radial-gradient(60% 100% at 50% 0%,rgba(47,141,109,.22) 0%,rgba(47,141,109,0) 70%),linear-gradient(180deg,#0b1e28 0%,var(--bg) 100%); }
+    [data-theme="dark"] .card-featured { background:linear-gradient(180deg,#112f2a 0%,#0d222b 65%,#0e212b 100%); border-color:#2c6855; }
+    [data-theme="dark"] .field input,[data-theme="dark"] .field select { background:#0a1921; color:var(--text); border-color:var(--border-strong); }
+    [data-theme="dark"] .ad-slot { background:#0c1f29; }
+    [data-theme="dark"] .site-footer { background:#0b1c25; }
+    .auto-scroll-dock { position:fixed; right:20px; bottom:20px; z-index:45; display:inline-flex; align-items:center; gap:8px; }
+    .auto-scroll-btn,.scroll-top-btn { display:inline-flex; align-items:center; justify-content:center; gap:7px; font-family:inherit; font-size:.82rem; font-weight:700; border-radius:999px; cursor:pointer; box-shadow:0 6px 20px rgba(14,42,56,.18); }
+    .auto-scroll-btn { height:40px; padding:0 15px; background:var(--primary); color:#fff; border:1.5px solid var(--primary); }
+    .auto-scroll-btn.is-scrolling { background:var(--accent); border-color:var(--accent); }
+    .auto-scroll-btn .as-icon-pause { display:none; }
+    .auto-scroll-btn.is-scrolling .as-icon-play { display:none; }
+    .auto-scroll-btn.is-scrolling .as-icon-pause { display:inline-flex; }
+    .scroll-top-btn { width:40px; height:40px; background:var(--card); color:var(--primary); border:1.5px solid var(--border-strong); }
+    .scroll-top-btn[hidden] { display:none !important; }
+    [data-theme="dark"] .auto-scroll-btn { background:#133128; border-color:var(--mint); color:var(--mint); }
+    [data-theme="dark"] .auto-scroll-btn.is-scrolling { background:var(--mint); color:#0b2430; }
+    [data-theme="dark"] .scroll-top-btn { color:var(--mint); }
+    @media (max-width:820px) { .tool-grid { grid-template-columns:1fr; } .related-links { grid-template-columns:1fr; } }
+    @media (max-width:760px) { .site-nav,.header-cta { display:none; } .nav-toggle { display:inline-flex; } }
+    @media (max-width:520px) { .brand-sub,.auto-scroll-label { display:none; } .auto-scroll-btn { width:42px; height:42px; padding:0; } }
+    @media print { .auto-scroll-dock { display:none !important; } }
+  </style>
+  <script>(function(){try{var s=localStorage.getItem("ftc-theme"),d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(s==="dark"||(!s&&d))document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/index.html">
+        <span class="brand-mark" aria-hidden="true"><svg width="38" height="38" viewBox="0 0 40 40" fill="none"><rect x="0.75" y="0.75" width="38.5" height="38.5" rx="11.25" fill="#0e2a38" stroke="#48a885" stroke-opacity="0.38" stroke-width="1.5"/><rect x="10" y="9.5" width="20" height="5" rx="2.5" fill="#8edab6"/><path d="M10 19.5C10 18.12 11.12 17 12.5 17H21.5C22.88 17 24 18.12 24 19.5C24 20.88 22.88 22 21.5 22H15V28C15 29.38 13.88 30.5 12.5 30.5C11.12 30.5 10 29.38 10 28V19.5Z" fill="#fff"/><path d="M20.5 26.8L23.5 29.8L30.2 22.5" stroke="#8edab6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Freelance<span class="brand-accent">TaxCalc</span><span class="brand-tld">.us</span></span><span class="brand-sub">2026 1099 Tax Estimator</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/index.html#calculator">Calculator</a>
+        <a href="/index.html#tax-rules">Gig &amp; W-2 Rules</a>
+        <a href="/index.html#quarterly-dates">Quarterly Dates</a>
+        <a href="/index.html#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" role="switch" aria-checked="false" aria-label="Toggle dark mode"><span class="theme-icon theme-icon-sun" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span><span class="theme-icon theme-icon-moon" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="theme-thumb" aria-hidden="true"></span></button>
+        <a class="header-cta" href="/index.html#calculator">Full 1099 Calculator &rarr;</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="/index.html#calculator">Calculator</a>
+      <a href="/index.html#tax-rules">Gig &amp; W-2 Rules</a>
+      <a href="/index.html#quarterly-dates">Quarterly Dates</a>
+      <a href="/index.html#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="page-kicker">Form 1040-ES Planner</p>
+      <h1>2026 Quarterly Estimated Tax Calculator</h1>
+      <p class="hero-lead">Calculate exact Q1&ndash;Q4 IRS estimated payments and compare the 90% current-year vs. 100%/110% prior-year safe-harbor rules to avoid underpayment penalties.</p>
+    </div>
+  </section>
+
+  <main class="container page-wrap">
+    <aside class="ad-slot" aria-label="Advertisement"><span class="ad-label">Advertisement</span><span class="ad-hint">Reserved 90px responsive banner slot</span></aside>
+
+    <div class="tool-grid">
+      <div class="card">
+        <h2>Your 2026 Tax &amp; Safe-Harbor Inputs</h2>
+        <div class="field"><label for="qEstTax"><span>Estimated 2026 Total Federal Tax ($)</span></label><input type="number" id="qEstTax" value="14500" min="0" step="250" /></div>
+        <div class="field"><label for="qWithheld"><span>Expected 2026 W-2 Federal Withholding ($)</span></label><input type="number" id="qWithheld" value="0" min="0" step="250" /></div>
+        <div class="field"><label for="qStateTax"><span>Estimated 2026 State Income Tax ($)</span></label><input type="number" id="qStateTax" value="3800" min="0" step="100" /></div>
+        <div class="field"><label for="qPriorTax"><span>2025 Prior-Year Total Federal Tax ($)</span></label><input type="number" id="qPriorTax" value="12000" min="0" step="250" /></div>
+        <label class="check-row" for="qHighAgi"><input type="checkbox" id="qHighAgi" /><span><strong>2025 AGI exceeded $150,000</strong><br /><small>Uses 110% prior-year safe harbor instead of 100%.</small></span></label>
+      </div>
+      <div class="card card-featured" aria-live="polite">
+        <h2>Recommended Quarterly Payment</h2>
+        <div class="callout">
+          <div>
+            <div class="callout-label">IRS Safe-Harbor Quarterly Amount</div>
+            <div class="callout-value tabular" id="outSafeQ">$0.00</div>
+            <div class="callout-sub" id="outMethodSub">Based on minimum penalty-free amount</div>
+          </div>
+          <div style="text-align:right;">
+            <div class="callout-label">Full Estimate + State / Qtr</div>
+            <div class="callout-value tabular" id="outFullQ" style="font-size:1.5rem;color:var(--mint);">$0.00</div>
+            <div class="callout-sub">No balance due in April</div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Quarter</th><th>Income Period</th><th>IRS Due Date</th><th class="num">Safe-Harbor</th><th class="num">Full + State</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Q1 2026</strong></td><td>Jan 1 &ndash; Mar 31</td><td>Apr 15, 2026</td><td class="num" id="sQ1">$0</td><td class="num" id="fQ1">$0</td></tr>
+              <tr><td><strong>Q2 2026</strong></td><td>Apr 1 &ndash; May 31</td><td>Jun 15, 2026</td><td class="num" id="sQ2">$0</td><td class="num" id="fQ2">$0</td></tr>
+              <tr><td><strong>Q3 2026</strong></td><td>Jun 1 &ndash; Aug 31</td><td>Sep 15, 2026</td><td class="num" id="sQ3">$0</td><td class="num" id="fQ3">$0</td></tr>
+              <tr><td><strong>Q4 2026</strong></td><td>Sep 1 &ndash; Dec 31</td><td>Jan 15, 2027</td><td class="num" id="sQ4">$0</td><td class="num" id="fQ4">$0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p id="outRequiredNote" style="font-size:.9rem;color:var(--muted);margin:10px 0 0;"></p>
+      </div>
+    </div>
+
+    <article class="card">
+      <h2>How IRS Safe-Harbor Rules Work in 2026</h2>
+      <p>The IRS charges underpayment penalties if you expect to owe <strong>$1,000 or more</strong> in federal tax after W-2 withholding and miss quarterly installments. To stay penalty-free, pay at least the lesser of <strong>90% of your 2026 federal tax</strong> or <strong>100% of your 2025 total tax</strong> (<strong>110%</strong> if 2025 AGI exceeded $150,000). Submit federal payments free via <strong>IRS Direct Pay</strong> or <strong>EFTPS</strong>, and pay state estimated taxes separately through your state Department of Revenue portal.</p>
+      <p>Need your exact 2026 federal and state tax numbers first? Run your full income and mileage figures in our <a href="/index.html#calculator">2026 1099 &amp; Self-Employment Tax Calculator</a>.</p>
+      <h2 style="margin-top:24px;">Related 1099 Tax Tools &amp; Guides</h2>
+      <ul class="related-links">
+        <li><a href="/1099-deductions-checklist/">1099 Deductions Checklist</a></li>
+        <li><a href="/w2-vs-1099-paycheck-calculator/">W-2 vs. 1099 Calculator</a></li>
+        <li><a href="/solo-401k-sep-ira-calculator/">Solo 401(k) &amp; SEP IRA Calculator</a></li>
+      </ul>
+    </article>
+
+    <aside class="ad-slot" aria-label="Advertisement"><span class="ad-label">Advertisement</span><span class="ad-hint">Reserved 90px responsive banner slot</span></aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="footer-brand" href="/index.html">Freelance<span class="brand-accent">TaxCalc</span>.us</a>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="/index.html">Home</a><a href="/about.html">About</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">&copy; 2026 FreelanceTaxCalc.us. Educational estimate only; consult a licensed CPA or tax advisor.</div>
+    </div>
+  </footer>
+  <div class="auto-scroll-dock" aria-label="Page scrolling controls">
+    <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="18 15 12 9 6 15"/></svg></button>
+    <button type="button" class="auto-scroll-btn" id="autoScrollBtn" aria-pressed="false" aria-label="Start auto scroll"><svg class="as-icon-play" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg><svg class="as-icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><span class="auto-scroll-label" id="autoScrollLabel">Auto Scroll</span></button>
+  </div>
+  <script>
+    (function () {
+      var fmt = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      var ids = ["qEstTax", "qWithheld", "qStateTax", "qPriorTax", "qHighAgi"];
+      function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) && v > 0 ? v : 0; }
+      function calc() {
+        var est = num("qEstTax"), wh = num("qWithheld"), st = num("qStateTax"), prior = num("qPriorTax");
+        var high = document.getElementById("qHighAgi").checked;
+        var netFedDue = Math.max(0, est - wh);
+        var minCurrent = est * 0.9;
+        var minPrior = prior * (high ? 1.1 : 1.0);
+        var safeAnnual = Math.max(0, Math.min(minCurrent, minPrior) - wh);
+        var safeQ = safeAnnual / 4;
+        var fullQ = (netFedDue + st) / 4;
+        document.getElementById("outSafeQ").textContent = fmt.format(safeQ);
+        document.getElementById("outFullQ").textContent = fmt.format(fullQ);
+        document.getElementById("outMethodSub").textContent = minPrior < minCurrent ? "Uses " + (high ? "110%" : "100%") + " prior-year safe harbor" : "Uses 90% of 2026 estimated tax";
+        ["1","2","3","4"].forEach(function (n) {
+          document.getElementById("sQ" + n).textContent = fmt.format(safeQ);
+          document.getElementById("fQ" + n).textContent = fmt.format(fullQ);
+        });
+        document.getElementById("outRequiredNote").textContent = netFedDue < 1000
+          ? "Your expected federal balance due (" + fmt.format(netFedDue) + ") is below $1,000, so IRS quarterly estimated payments are generally not required."
+          : "To avoid an IRS underpayment penalty, make sure total 2026 payments plus withholding reach at least " + fmt.format(Math.min(minCurrent, minPrior)) + " for the year.";
+      }
+      ids.forEach(function (id) { var el = document.getElementById(id); el.addEventListener("input", calc); el.addEventListener("change", calc); });
+      calc();
+
+      var navT = document.getElementById("navToggle"), mobN = document.getElementById("mobileNav");
+      if (navT && mobN) navT.addEventListener("click", function () { navT.setAttribute("aria-expanded", String(mobN.classList.toggle("is-open"))); });
+      var t = document.getElementById("themeToggle");
+      function stBtn() { if (t) t.setAttribute("aria-checked", String(document.documentElement.getAttribute("data-theme") === "dark")); }
+      if (t) { stBtn(); t.addEventListener("click", function () { var d = document.documentElement.getAttribute("data-theme") !== "dark"; if (d) document.documentElement.setAttribute("data-theme", "dark"); else document.documentElement.removeAttribute("data-theme"); try { localStorage.setItem("ftc-theme", d ? "dark" : "light"); } catch (e) {} stBtn(); }); }
+      var ab = document.getElementById("autoScrollBtn"), al = document.getElementById("autoScrollLabel"), tb = document.getElementById("scrollTopBtn"), run = false, raf = null, lt = 0, py = 0;
+      function mY() { return Math.max(0, document.documentElement.scrollHeight - window.innerHeight); }
+      function jmp(y) { try { window.scrollTo({ top: y, behavior: "instant" }); } catch (e) { window.scrollTo(0, y); } }
+      function sync() { if (tb) tb.hidden = (window.scrollY || 0) < 360; }
+      function stop() { run = false; if (raf !== null) { cancelAnimationFrame(raf); raf = null; } ab.classList.remove("is-scrolling"); ab.setAttribute("aria-pressed", "false"); al.textContent = "Auto Scroll"; }
+      function step(ts) { if (!run) return; if (!lt) lt = ts; py += 65 * Math.min(0.05, Math.max(0, (ts - lt) / 1000)); lt = ts; var lim = mY(); if (py >= lim) { jmp(lim); stop(); sync(); return; } jmp(py); raf = requestAnimationFrame(step); }
+      ab.addEventListener("click", function () { if (run) return stop(); var lim = mY(); if (lim <= 4) return; py = window.scrollY || 0; if (py >= lim - 4) { py = 0; jmp(0); } run = true; lt = 0; ab.classList.add("is-scrolling"); ab.setAttribute("aria-pressed", "true"); al.textContent = "Pause"; raf = requestAnimationFrame(step); });
+      tb.addEventListener("click", function () { stop(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      window.addEventListener("scroll", sync, { passive: true });
+      window.addEventListener("wheel", function () { if (run) stop(); }, { passive: true });
+      window.addEventListener("touchstart", function () { if (run) stop(); }, { passive: true });
+      sync();
+    })();
+  </script>
+</body>
+</html>

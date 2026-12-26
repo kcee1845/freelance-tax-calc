@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 Solo 401(k) vs. SEP IRA Calculator | FreelanceTaxCalc.us</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Crect width='40' height='40' rx='12' fill='%230e2a38'/%3E%3Crect x='10' y='9.5' width='20' height='5' rx='2.5' fill='%238edab6'/%3E%3Cpath d='M10 19.5C10 18.12 11.12 17 12.5 17H21.5C22.88 17 24 18.12 24 19.5C24 20.88 22.88 22 21.5 22H15V28C15 29.38 13.88 30.5 12.5 30.5C11.12 30.5 10 29.38 10 28V19.5Z' fill='%23ffffff'/%3E%3Cpath d='M20.5 26.8L23.5 29.8L30.2 22.5' stroke='%238edab6' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <meta name="description" content="Calculate your maximum 2026 Solo 401(k) ($24,500 deferral / $72,000 cap) and SEP IRA contributions plus estimated federal and state income tax savings." />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <link rel="canonical" href="https://freelancetaxcalc.us/solo-401k-sep-ira-calculator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FreelanceTaxCalc.us" />
+  <meta property="og:title" content="2026 Solo 401(k) vs. SEP IRA Calculator | FreelanceTaxCalc.us" />
+  <meta property="og:description" content="Compare 2026 maximum Solo 401(k) and SEP IRA contribution limits, catch-up tiers, and estimated income tax savings." />
+  <meta property="og:url" content="https://freelancetaxcalc.us/solo-401k-sep-ira-calculator/" />
+  <meta property="og:image" content="https://freelancetaxcalc.us/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="2026 Solo 401(k) vs. SEP IRA Calculator | FreelanceTaxCalc.us" />
+  <meta name="twitter:description" content="Estimate 2026 Solo 401(k) and SEP IRA maximum contributions and tax savings instantly." />
+  <meta name="twitter:image" content="https://freelancetaxcalc.us/og-image.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "2026 Solo 401(k) & SEP IRA Tax Savings Calculator",
+    "url": "https://freelancetaxcalc.us/solo-401k-sep-ira-calculator/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <style>
+    :root { --primary:#0e2a38; --primary-hover:#091d27; --accent:#2f8d6d; --accent-dark:#226f55; --mint:#8edab6; --mint-soft:#e7f6ef; --mint-pale:#f2faf6; --mint-border:#bfe3d3; --bg:#f6faf8; --card:#ffffff; --text:#0e222e; --muted:#455b66; --subtle:#627782; --border:#dce7e2; --border-strong:#c2d4cd; --radius-xl:20px; --radius-md:12px; --radius-sm:8px; --radius-pill:999px; --shadow-card:0 2px 6px rgba(14,42,56,.03),0 12px 32px rgba(14,42,56,.06); --font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; --font-mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; --max-w:1140px; }
+    *,*::before,*::after { box-sizing:border-box; } html { scroll-behavior:smooth; }
+    body { margin:0; font-family:var(--font-sans); font-size:16px; line-height:1.65; color:var(--text); background:var(--bg); }
+    a { color:var(--accent-dark); text-decoration:none; } a:hover { text-decoration:underline; }
+    .container { width:100%; max-width:var(--max-w); margin:0 auto; padding:0 24px; }
+    .tabular { font-variant-numeric:tabular-nums; }
+    .site-header { position:sticky; top:0; z-index:50; background:rgba(246,250,248,.92); border-bottom:1px solid rgba(220,231,226,.9); backdrop-filter:blur(10px); }
+    .header-inner { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:68px; padding:8px 0; }
+    .brand { display:inline-flex; align-items:center; gap:11px; color:var(--primary); white-space:nowrap; }
+    .brand-mark { display:inline-flex; width:38px; height:38px; border-radius:11px; }
+    .brand-text { display:flex; flex-direction:column; line-height:1.05; }
+    .brand-name { font-size:1.06rem; font-weight:800; letter-spacing:-.03em; color:var(--primary); }
+    .brand-accent { color:var(--accent); } .brand-tld { font-size:.92rem; font-weight:700; color:var(--subtle); }
+    .brand-sub { margin-top:2px; font-size:.58rem; font-weight:700; letter-spacing:.15em; text-transform:uppercase; color:var(--subtle); }
+    .site-nav { display:flex; align-items:center; gap:28px; } .site-nav a { font-size:.9rem; font-weight:500; color:var(--muted); white-space:nowrap; }
+    .header-actions { display:flex; align-items:center; gap:12px; }
+    .header-cta { display:inline-flex; align-items:center; padding:10px 20px; border-radius:var(--radius-pill); background:var(--primary); color:#fff; font-size:.875rem; font-weight:600; white-space:nowrap; }
+    .theme-toggle { position:relative; display:inline-flex; align-items:center; justify-content:space-between; width:54px; height:30px; padding:0 7px; border-radius:var(--radius-pill); border:1px solid var(--border-strong); background:#e9f2ee; cursor:pointer; }
+    .theme-icon { position:relative; z-index:2; display:inline-flex; } .theme-icon-sun { color:#b45309; } .theme-icon-moon { color:#546d78; }
+    .theme-thumb { position:absolute; top:3px; left:3px; z-index:1; width:22px; height:22px; border-radius:50%; background:#fff; transition:transform .22s ease; }
+    .nav-toggle { display:none; align-items:center; justify-content:center; width:40px; height:40px; border:1px solid var(--border-strong); border-radius:var(--radius-sm); background:var(--card); color:var(--primary); cursor:pointer; }
+    .mobile-nav { display:none; border-top:1px solid var(--border); background:var(--card); padding:12px 24px 18px; }
+    .mobile-nav.is-open { display:block; } .mobile-nav a { display:block; padding:11px 4px; color:var(--text); border-bottom:1px solid var(--border); }
+    .page-hero { background:radial-gradient(60% 100% at 50% 0%,rgba(142,218,182,.35) 0%,rgba(142,218,182,0) 70%),linear-gradient(180deg,#edf7f3 0%,var(--bg) 100%); padding:52px 0 36px; border-bottom:1px solid var(--border); text-align:center; }
+    .page-hero .container { display:flex; flex-direction:column; align-items:center; }
+    .page-kicker { margin:0 0 10px; font-size:.78rem; font-weight:700; letter-spacing:.14em; text-indent:.14em; text-transform:uppercase; color:var(--accent); }
+    .page-hero h1 { margin:0 0 14px; font-size:clamp(1.85rem,3.6vw,2.65rem); font-weight:800; line-height:1.15; letter-spacing:-.025em; color:var(--primary); text-wrap:balance; }
+    .hero-lead { margin:0; max-width:640px; font-size:1.02rem; color:var(--muted); text-wrap:balance; }
+    .page-wrap { padding:34px 0 24px; }
+    .tool-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); gap:24px; margin-bottom:28px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius-xl); box-shadow:var(--shadow-card); padding:28px; }
+    .card-featured { background:linear-gradient(180deg,#effaf5 0%,#e4f5ed 55%,#f7fcfa 100%); border:1.5px solid var(--mint-border); }
+    .card h2 { margin:0 0 14px; font-size:1.25rem; font-weight:800; color:var(--primary); }
+    .field { margin-bottom:15px; } .field label { display:block; font-size:.875rem; font-weight:600; color:var(--primary); margin-bottom:5px; }
+    .field input,.field select { width:100%; min-height:44px; padding:10px 14px; font-family:inherit; font-size:.96rem; color:var(--text); background:#fff; border:1px solid var(--border-strong); border-radius:var(--radius-md); }
+    .callout { background:linear-gradient(110deg,#0e2a38 0%,#163d4f 100%); color:#fff; border-radius:16px; padding:20px 22px; margin-bottom:18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    .callout-label { font-size:.78rem; font-weight:600; color:var(--mint); }
+    .callout-value { font-size:1.9rem; font-weight:800; line-height:1.1; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:var(--radius-md); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; text-align:left; }
+    th,td { padding:12px 14px; border-bottom:1px solid var(--border); }
+    th { background:var(--mint-pale); color:var(--primary); font-weight:700; }
+    .num { font-family:var(--font-mono); text-align:right; white-space:nowrap; }
+    .ad-slot { display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:90px; max-width:970px; margin:24px auto; background:#f0f6f3; border:1px dashed var(--border-strong); border-radius:var(--radius-md); color:var(--subtle); text-align:center; padding:12px; }
+    .ad-label { font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; font-weight:700; }
+    .related-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:14px; padding:0; list-style:none; }
+    .related-links a { display:block; padding:12px 14px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--mint-pale); font-weight:600; font-size:.88rem; }
+    .site-footer { margin-top:44px; background:#fff; border-top:1px solid var(--border); padding:32px 0; }
+    .footer-top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; padding-bottom:18px; border-bottom:1px solid var(--border); }
+    .footer-brand { font-weight:800; color:var(--primary); }
+    .footer-links { display:flex; flex-wrap:wrap; gap:20px; } .footer-links a { font-size:.875rem; color:var(--muted); }
+    .footer-bottom { padding-top:16px; font-size:.8rem; color:var(--subtle); }
+    [data-theme="dark"] { color-scheme:dark; --bg:#08151d; --card:#0e212b; --text:#eaf3f0; --muted:#a9c0c6; --subtle:#829ea6; --border:#1e3744; --border-strong:#2c4c5d; --mint-soft:#133128; --mint-pale:#102630; --mint-border:#285e4d; }
+    [data-theme="dark"] a { color:var(--mint); } [data-theme="dark"] .site-header { background:rgba(8,21,29,.9); border-bottom-color:var(--border); }
+    [data-theme="dark"] .brand-name,[data-theme="dark"] .footer-brand,[data-theme="dark"] .page-hero h1,[data-theme="dark"] .card h2,[data-theme="dark"] .field label,[data-theme="dark"] th,[data-theme="dark"] .mobile-nav a { color:#eaf5f1; }
+    [data-theme="dark"] .brand-accent { color:var(--mint); } [data-theme="dark"] .header-cta { background:var(--mint); color:#0b2430; }
+    [data-theme="dark"] .theme-toggle { background:#16303c; border-color:#3d7863; } [data-theme="dark"] .theme-thumb { transform:translateX(24px); background:var(--mint); }
+    [data-theme="dark"] .page-hero { background:radial-gradient(60% 100% at 50% 0%,rgba(47,141,109,.22) 0%,rgba(47,141,109,0) 70%),linear-gradient(180deg,#0b1e28 0%,var(--bg) 100%); }
+    [data-theme="dark"] .card-featured { background:linear-gradient(180deg,#112f2a 0%,#0d222b 65%,#0e212b 100%); border-color:#2c6855; }
+    [data-theme="dark"] .field input,[data-theme="dark"] .field select { background:#0a1921; color:var(--text); }
+    [data-theme="dark"] .ad-slot { background:#0c1f29; } [data-theme="dark"] .site-footer { background:#0b1c25; }
+    .auto-scroll-dock { position:fixed; right:20px; bottom:20px; z-index:45; display:inline-flex; align-items:center; gap:8px; }
+    .auto-scroll-btn,.scroll-top-btn { display:inline-flex; align-items:center; justify-content:center; gap:7px; font-family:inherit; font-size:.82rem; font-weight:700; border-radius:999px; cursor:pointer; box-shadow:0 6px 20px rgba(14,42,56,.18); }
+    .auto-scroll-btn { height:40px; padding:0 15px; background:var(--primary); color:#fff; border:1.5px solid var(--primary); }
+    .auto-scroll-btn.is-scrolling { background:var(--accent); border-color:var(--accent); }
+    .auto-scroll-btn .as-icon-pause { display:none; } .auto-scroll-btn.is-scrolling .as-icon-play { display:none; } .auto-scroll-btn.is-scrolling .as-icon-pause { display:inline-flex; }
+    .scroll-top-btn { width:40px; height:40px; background:var(--card); color:var(--primary); border:1.5px solid var(--border-strong); }
+    .scroll-top-btn[hidden] { display:none !important; }
+    [data-theme="dark"] .auto-scroll-btn { background:#133128; border-color:var(--mint); color:var(--mint); }
+    [data-theme="dark"] .auto-scroll-btn.is-scrolling { background:var(--mint); color:#0b2430; }
+    [data-theme="dark"] .scroll-top-btn { color:var(--mint); }
+    @media (max-width:820px) { .tool-grid,.related-links { grid-template-columns:1fr; } }
+    @media (max-width:760px) { .site-nav,.header-cta { display:none; } .nav-toggle { display:inline-flex; } }
+    @media (max-width:520px) { .brand-sub,.auto-scroll-label { display:none; } .auto-scroll-btn { width:42px; height:42px; padding:0; } }
+    @media print { .auto-scroll-dock { display:none !important; } }
+  </style>
+  <script>(function(){try{var s=localStorage.getItem("ftc-theme"),d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(s==="dark"||(!s&&d))document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/index.html"><span class="brand-mark" aria-hidden="true"><svg width="38" height="38" viewBox="0 0 40 40" fill="none"><rect x="0.75" y="0.75" width="38.5" height="38.5" rx="11.25" fill="#0e2a38" stroke="#48a885" stroke-opacity="0.38" stroke-width="1.5"/><rect x="10" y="9.5" width="20" height="5" rx="2.5" fill="#8edab6"/><path d="M10 19.5C10 18.12 11.12 17 12.5 17H21.5C22.88 17 24 18.12 24 19.5C24 20.88 22.88 22 21.5 22H15V28C15 29.38 13.88 30.5 12.5 30.5C11.12 30.5 10 29.38 10 28V19.5Z" fill="#fff"/><path d="M20.5 26.8L23.5 29.8L30.2 22.5" stroke="#8edab6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand-text"><span class="brand-name">Freelance<span class="brand-accent">TaxCalc</span><span class="brand-tld">.us</span></span><span class="brand-sub">2026 1099 Tax Estimator</span></span></a>
+      <nav class="site-nav" aria-label="Primary navigation"><a href="/index.html#calculator">Calculator</a><a href="/index.html#tax-rules">Gig &amp; W-2 Rules</a><a href="/index.html#quarterly-dates">Quarterly Dates</a><a href="/index.html#faq">FAQ</a></nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" role="switch" aria-checked="false" aria-label="Toggle dark mode"><span class="theme-icon theme-icon-sun" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span><span class="theme-icon theme-icon-moon" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="theme-thumb" aria-hidden="true"></span></button>
+        <a class="header-cta" href="/index.html#calculator">Full 1099 Calculator &rarr;</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><a href="/index.html#calculator">Calculator</a><a href="/index.html#tax-rules">Gig &amp; W-2 Rules</a><a href="/index.html#quarterly-dates">Quarterly Dates</a><a href="/index.html#faq">FAQ</a></nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="page-kicker">Retirement Tax Shelter</p>
+      <h1>2026 Solo 401(k) &amp; SEP IRA Tax Savings Calculator</h1>
+      <p class="hero-lead">Compare how much you can shelter for retirement in 2026 and estimate your combined federal and state income tax savings as a sole proprietor.</p>
+    </div>
+  </section>
+
+  <main class="container page-wrap">
+    <aside class="ad-slot" aria-label="Advertisement"><span class="ad-label">Advertisement</span><span style="font-size:.78rem;margin-top:4px;">Reserved 90px responsive banner slot</span></aside>
+    <div class="tool-grid">
+      <div class="card">
+        <h2>2026 Income &amp; Plan Inputs</h2>
+        <div class="field"><label for="retProfit">Net 1099 Business Profit ($)</label><input type="number" id="retProfit" value="95000" min="0" step="1000" /></div>
+        <div class="field"><label for="retAge">Your Age Tier in 2026</label><select id="retAge"><option value="under50" selected>Under Age 50 ($24,500 deferral / $72,000 cap)</option><option value="50plus">Age 50&ndash;59 or 64+ (+$8,000 catch-up / $80,000 cap)</option><option value="60to63">Age 60&ndash;63 (+$11,250 super catch-up / $83,250 cap)</option></select></div>
+        <div class="field"><label for="retW2Def">Employee 401(k) Deferral Already Used at W-2 Job ($)</label><input type="number" id="retW2Def" value="0" min="0" step="500" /></div>
+        <div class="field"><label for="retTaxRate">Marginal Fed + State Income Tax Rate (%)</label><input type="number" id="retTaxRate" value="27" min="0" max="55" step="0.5" /></div>
+      </div>
+      <div class="card card-featured" aria-live="polite">
+        <h2>2026 Max Contribution Comparison</h2>
+        <div class="callout">
+          <div><div class="callout-label">Max Solo 401(k) Contribution</div><div class="callout-value tabular" id="outSoloMax">$0</div></div>
+          <div style="text-align:right;"><div class="callout-label">Est. Income Tax Saved</div><div class="callout-value tabular" id="outSoloSave" style="color:var(--mint);">$0</div></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Plan Component (Sole Proprietor)</th><th class="num">Solo 401(k)</th><th class="num">SEP IRA</th></tr></thead>
+            <tbody>
+              <tr><td>Adjusted SE Earnings (Profit &minus; 50% SE Tax)</td><td class="num" id="tAdj1">$0</td><td class="num" id="tAdj2">$0</td></tr>
+              <tr><td>Employee Elective Deferral (inc. catch-up)</td><td class="num" id="tEmp">$0</td><td class="num">$0</td></tr>
+              <tr><td>Employer Profit-Sharing (20% of Adj. SE)</td><td class="num" id="tEr1">$0</td><td class="num" id="tEr2">$0</td></tr>
+              <tr><td><strong>Total Maximum Contribution</strong></td><td class="num"><strong id="tSoloTot">$0</strong></td><td class="num"><strong id="tSepTot">$0</strong></td></tr>
+              <tr><td><strong>Est. Income Tax Savings</strong></td><td class="num"><strong id="tSoloSav">$0</strong></td><td class="num"><strong id="tSepSav">$0</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:.85rem;color:var(--muted);">Traditional pre-tax contributions reduce <strong>federal and most state income taxes</strong>—they do not reduce the 15.3% self-employment tax. Combined employee deferral across all 401(k) plans is shared.</p>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Related 1099 Tax Tools &amp; Guides</h2>
+      <ul class="related-links">
+        <li><a href="/index.html#calculator">Main 2026 1099 Calculator</a></li>
+        <li><a href="/1099-deductions-checklist/">1099 Deductions Checklist</a></li>
+        <li><a href="/llc-vs-sole-proprietor-tax-guide/">LLC vs. Sole Proprietor Guide</a></li>
+      </ul>
+    </div>
+    <aside class="ad-slot" aria-label="Advertisement"><span class="ad-label">Advertisement</span><span style="font-size:.78rem;margin-top:4px;">Reserved 90px responsive banner slot</span></aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top"><a class="footer-brand" href="/index.html">Freelance<span class="brand-accent">TaxCalc</span>.us</a><nav class="footer-links" aria-label="Footer navigation"><a href="/index.html">Home</a><a href="/about.html">About</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/contact.html">Contact</a></nav></div>
+      <div class="footer-bottom">&copy; 2026 FreelanceTaxCalc.us. Educational estimate based on 2026 IRS retirement limits; confirm with your plan custodian or CPA.</div>
+    </div>
+  </footer>
+  <div class="auto-scroll-dock" aria-label="Page scrolling controls">
+    <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="18 15 12 9 6 15"/></svg></button>
+    <button type="button" class="auto-scroll-btn" id="autoScrollBtn" aria-pressed="false" aria-label="Start auto scroll"><svg class="as-icon-play" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg><svg class="as-icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><span class="auto-scroll-label" id="autoScrollLabel">Auto Scroll</span></button>
+  </div>
+  <script>
+    (function () {
+      var fmt = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+      function n(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) && v > 0 ? v : 0; }
+      function calc() {
+        var profit = n("retProfit"), age = document.getElementById("retAge").value, w2Def = n("retW2Def"), rate = Math.min(55, n("retTaxRate")) / 100;
+        var seTax = profit >= 400 ? Math.min(profit * 0.9235, 184500) * 0.124 + profit * 0.9235 * 0.029 : 0;
+        var adjSe = Math.max(0, profit - seTax * 0.5);
+        var cappedAdj = Math.min(adjSe, 360000);
+        var baseDef = 24500;
+        var catchUp = age === "60to63" ? 11250 : (age === "50plus" ? 8000 : 0);
+        var maxDeferral = Math.max(0, baseDef + catchUp - w2Def);
+        var empContrib = Math.min(adjSe, maxDeferral);
+        var employer20 = cappedAdj * 0.20;
+        var soloCapBase = 72000;
+        var soloNonCatch = Math.min(soloCapBase, Math.min(adjSe, Math.max(0, baseDef - w2Def)) + employer20);
+        var soloCatchActual = Math.min(catchUp, Math.max(0, adjSe - soloNonCatch));
+        var soloTotal = Math.min(adjSe, soloNonCatch + soloCatchActual);
+        var soloEmpShow = Math.min(empContrib, soloTotal);
+        var soloErShow = Math.max(0, soloTotal - soloEmpShow);
+        var sepTotal = Math.min(72000, employer20);
+        document.getElementById("outSoloMax").textContent = fmt.format(soloTotal);
+        document.getElementById("outSoloSave").textContent = fmt.format(soloTotal * rate);
+        document.getElementById("tAdj1").textContent = fmt.format(adjSe);
+        document.getElementById("tAdj2").textContent = fmt.format(adjSe);
+        document.getElementById("tEmp").textContent = fmt.format(soloEmpShow);
+        document.getElementById("tEr1").textContent = fmt.format(soloErShow);
+        document.getElementById("tEr2").textContent = fmt.format(sepTotal);
+        document.getElementById("tSoloTot").textContent = fmt.format(soloTotal);
+        document.getElementById("tSepTot").textContent = fmt.format(sepTotal);
+        document.getElementById("tSoloSav").textContent = fmt.format(soloTotal * rate);
+        document.getElementById("tSepSav").textContent = fmt.format(sepTotal * rate);
+      }
+      ["retProfit","retAge","retW2Def","retTaxRate"].forEach(function (id) { var e = document.getElementById(id); e.addEventListener("input", calc); e.addEventListener("change", calc); });
+      calc();
+      var navT = document.getElementById("navToggle"), mobN = document.getElementById("mobileNav");
+      if (navT && mobN) navT.addEventListener("click", function () { navT.setAttribute("aria-expanded", String(mobN.classList.toggle("is-open"))); });
+      var t = document.getElementById("themeToggle");
+      function stBtn() { if (t) t.setAttribute("aria-checked", String(document.documentElement.getAttribute("data-theme") === "dark")); }
+      if (t) { stBtn(); t.addEventListener("click", function () { var d = document.documentElement.getAttribute("data-theme") !== "dark"; if (d) document.documentElement.setAttribute("data-theme", "dark"); else document.documentElement.removeAttribute("data-theme"); try { localStorage.setItem("ftc-theme", d ? "dark" : "light"); } catch (e) {} stBtn(); }); }
+      var ab = document.getElementById("autoScrollBtn"), al = document.getElementById("autoScrollLabel"), tb = document.getElementById("scrollTopBtn"), run = false, raf = null, lt = 0, py = 0;
+      function mY() { return Math.max(0, document.documentElement.scrollHeight - window.innerHeight); }
+      function jmp(y) { try { window.scrollTo({ top: y, behavior: "instant" }); } catch (e) { window.scrollTo(0, y); } }
+      function sync() { if (tb) tb.hidden = (window.scrollY || 0) < 360; }
+      function stop() { run = false; if (raf !== null) { cancelAnimationFrame(raf); raf = null; } ab.classList.remove("is-scrolling"); ab.setAttribute("aria-pressed", "false"); al.textContent = "Auto Scroll"; }
+      function step(ts) { if (!run) return; if (!lt) lt = ts; py += 65 * Math.min(0.05, Math.max(0, (ts - lt) / 1000)); lt = ts; var lim = mY(); if (py >= lim) { jmp(lim); stop(); sync(); return; } jmp(py); raf = requestAnimationFrame(step); }
+      ab.addEventListener("click", function () { if (run) return stop(); var lim = mY(); if (lim <= 4) return; py = window.scrollY || 0; if (py >= lim - 4) { py = 0; jmp(0); } run = true; lt = 0; ab.classList.add("is-scrolling"); ab.setAttribute("aria-pressed", "true"); al.textContent = "Pause"; raf = requestAnimationFrame(step); });
+      tb.addEventListener("click", function () { stop(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      window.addEventListener("scroll", sync, { passive: true });
+      window.addEventListener("wheel", function () { if (run) stop(); }, { passive: true });
+      window.addEventListener("touchstart", function () { if (run) stop(); }, { passive: true });
+      sync();
+    })();
+  </script>
+</body>
+</html>
